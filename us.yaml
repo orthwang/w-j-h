@@ -1,4 +1,4 @@
-# version: 2026-10-03
+# version: 2026-11-28
 # description: US region lock & Comprehensive AI patch (Google + Copilot Cloud.Microsoft Optimized + Streaming + Pixel/VPN)
 # repository: orthwang/w-j-h/us.yaml
 
@@ -105,11 +105,6 @@ payload:
   - DOMAIN-SUFFIX,logincdn.msauth.net
   - DOMAIN-SUFFIX,login.windows.net
   - DOMAIN-SUFFIX,device.login.microsoftonline.com
-
-  # --- 微软核心调度与流量中继 (Copilot 依赖) ---
-  - DOMAIN-SUFFIX,trafficmanager.net
-  - DOMAIN-SUFFIX,azureedge.net
-  - DOMAIN-SUFFIX,msecnd.net
 
   # =======================================================
   # 4. VPN by Google / Pixel 专属特性底层
