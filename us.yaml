@@ -3,12 +3,23 @@
 # repository: orthwang/w-j-h/us.yaml
 
 payload:
+  # =======================================================
+  # 0. 自建订阅与服务管理链路 (防阻断 / 订阅更新代理)
+  # =======================================================
   - DOMAIN-SUFFIX,wraine.de
+
+  # =======================================================
+  # 1. 强锁美区流媒体与基础服务
+  # =======================================================
   - DOMAIN-SUFFIX,sling.com
   - DOMAIN-SUFFIX,pluto.tv
   - DOMAIN-SUFFIX,tubitv.com
   - DOMAIN-SUFFIX,plex.tv
   - DOMAIN-SUFFIX,peacocktv.com
+
+  # =======================================================
+  # 2. Gemini / Google AI / Labs (核心锁美区链)
+  # =======================================================
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,generativelanguage-pa.googleapis.com
@@ -30,6 +41,11 @@ payload:
   - DOMAIN-SUFFIX,notebooklm.google
   - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
+
+  # =======================================================
+  # 3. Microsoft Copilot & 现代云端微服务链路 (精准闭环)
+  # =======================================================
+  # --- Copilot 专属入口、会话网关与动态接口 ---
   - DOMAIN-SUFFIX,copilot.microsoft.com
   - DOMAIN-SUFFIX,copilot.cloud.microsoft
   - DOMAIN-SUFFIX,copilot.azure.com
@@ -46,10 +62,14 @@ payload:
   - DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
   - DOMAIN-SUFFIX,copilot-assets.microsoft.com
   - DOMAIN-SUFFIX,copilot-telemetry.microsoft.com
+
+  # --- Copilot App Runtime / ECS / 云凭证与微服务 (日志精准补齐) ---
   - DOMAIN-SUFFIX,cloud.microsoft
   - DOMAIN-SUFFIX,svc.cloud.microsoft
   - DOMAIN-SUFFIX,ecs.office.com
   - DOMAIN-SUFFIX,titles.prod.mos.microsoft.com
+
+  # --- Office Runtime 与多模态设计支持 ---
   - DOMAIN-SUFFIX,officeapps.live.com
   - DOMAIN-SUFFIX,designerapp.officeapps.live.com
   - DOMAIN-SUFFIX,odc.officeapps.live.com
@@ -60,12 +80,18 @@ payload:
   - DOMAIN-SUFFIX,graph.microsoft.com
   - DOMAIN-SUFFIX,graph.office.net
   - DOMAIN-SUFFIX,ai.azure.com
+
+  # --- Realtime Channel 双向长连接通道 ---
   - DOMAIN-SUFFIX,trouter.skype.com
   - DOMAIN-SUFFIX,teams.microsoft.com
+
+  # --- Microsoft Start / MSN / Discover 内容流 ---
   - DOMAIN-SUFFIX,msn.com
   - DOMAIN-SUFFIX,microsoftstart.com
   - DOMAIN-SUFFIX,edgeassetservice.azureedge.net
   - DOMAIN-SUFFIX,img-s-msn-com.akamaized.net
+
+  # --- 微软移动与桌面端鉴权链路 (OAuth / Entra / Token 刷新) ---
   - DOMAIN-SUFFIX,login.live.com
   - DOMAIN-SUFFIX,login.microsoftonline.com
   - DOMAIN-SUFFIX,account.live.com
@@ -79,6 +105,10 @@ payload:
   - DOMAIN-SUFFIX,logincdn.msauth.net
   - DOMAIN-SUFFIX,login.windows.net
   - DOMAIN-SUFFIX,device.login.microsoftonline.com
+
+  # =======================================================
+  # 4. VPN by Google / Pixel 专属特性底层
+  # =======================================================
   - DOMAIN-SUFFIX,vpn.googleapis.com
   - DOMAIN-SUFFIX,clientservices.googleapis.com
   - DOMAIN-SUFFIX,blind-rsa.googleapis.com
