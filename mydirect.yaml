@@ -40,4 +40,5 @@ payload:
   
   #- DOMAIN-KEYWORD,lilyemby
   #- DOMAIN-KEYWORD,mobaiemby
+  - DOMAIN,tv.micu.hk
 - DOMAIN-SUFFIX,right.com.cn
